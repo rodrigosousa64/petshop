@@ -1,0 +1,65 @@
+body {
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 100px;
+
+}
+
+.card {
+
+    background-color: rgb(248, 247, 247);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow:  0 5px 15px rgba(0, 0, 0,.15);
+    text-align: center;
+    transition: all 0.5 ease;
+   
+    
+
+}
+
+
+
+.card:hover {
+    transform: translate(-15px) rotate(3deg);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, alpha);
+}
+
+
+button{
+    background-color: royalblue;
+    transition: all 0.5s ;
+    animation: pulso 2s infinite ease-in-out;
+}
+button:hover {
+    background-color: blue;
+
+    transform: 
+    scale(1.15)
+    rotate(8deg)
+    translateY();
+}
+
+@keyframes pulso {
+    0%{
+        opacity: 1;
+        transform: scale(1);
+
+    }
+    
+    50%{
+         opacity: 0.7;
+        transform: scale(1.08);
+
+    }
+
+    100%{
+
+        opacity: 1;
+        transform: scale(1);
+
+
+    }
+}

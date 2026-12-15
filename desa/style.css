@@ -1,0 +1,59 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 100px;
+    height: 100vh;
+
+}
+
+.card1{
+    background-color: rgba(252, 0, 0, 0.733);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow:  0 5px 15px rgba(0, 0, 0,.15);
+    text-align: center;
+    transition: all 0.5 ease;
+    height: 100px;
+    
+}
+
+.card2{
+    background-color: rgba(0, 4, 252, 0.63);
+}
+    
+
+.card3{
+    background-color: rgba(8, 252, 0, 0.651);
+    
+}
+
+
+
+
+.card1:hover {
+    transform:  rotate(150deg);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+    transition: all 0.5s 
+}
+
+
+.card1.card2:hover {
+    transform: scale(1.5);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+    transition: all 0.5s 
+}
+
+.card1.card3:hover {
+    transform: translate(50px) ;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+    transition: all 0.5s 
+}
+
